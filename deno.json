@@ -1,7 +1,7 @@
 {
   "name": "@shibisty/grapesjs-site-pages",
   "version": "2.16.0",
-  "description": "GrapesJS plugin: a Pages sidebar — pages in IndexedDB with per-page undo/redo, copy/paste between pages and manual REST sync, or (remote mode) a server-first CMS editor with layouts, templates, a page tree, publishing and revisions; the whole site exports to and imports from a ZIP archive.",
+  "description": "GrapesJS plugin: a Pages sidebar — pages in IndexedDB with per-page undo/redo, copy/paste between pages and manual REST sync, or (remote mode) a server-first CMS editor with layouts, templates, a page tree, publishing and revisions; the whole site…",
   "license": "MIT",
   "exports": {
     ".": "./src/index.ts",
@@ -32,7 +32,8 @@
     ],
     "exclude": [
       "src/**/*.test.ts",
-      "src/**/*.spec.ts"
+      "src/**/*.spec.ts",
+      "src/augment.ts"
     ]
   }
 }
